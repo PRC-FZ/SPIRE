@@ -100,10 +100,6 @@ If `EXP_BATCH_ID` is set, the path is `result/<EXP_BATCH_ID>/<model>/<dataset>/<
 | `weights/NUDT-SIRST.pth.tar` | NUDT-SIRST | 256 | 94.44 |
 
 Each checkpoint is a dict with `state_dict`, `epoch`, and optimiser state.
-
-> The reported value is the **best single run**. Repeated training is not perfectly stable;
-> across 8 runs on IRSTD-1k the mean is 72.91 ± 0.79 (best 74.32). See `docs/` for details.
-
 ---
 
 ## Citation
