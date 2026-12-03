@@ -119,5 +119,4 @@ Each checkpoint is a dict with `state_dict`, `epoch`, and optimiser state.
 
 ## License
 
-Please add a license file before publishing (e.g. MIT or Apache-2.0).
-Third-party datasets are governed by their own licences.
+
