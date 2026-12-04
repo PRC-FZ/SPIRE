@@ -2,7 +2,7 @@
 
 Official PyTorch implementation of **SPIRE-Net** for infrared small-target detection.
 
-SPIRE-Net augments a Res-CBAM U-Net with two lightweight, physically motivated modules:
+SPIRE-Net main with two lightweight, physically motivated modules:
 
 | Module | Prior | Where | What it does |
 |--------|-------|-------|--------------|
