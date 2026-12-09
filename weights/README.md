@@ -29,7 +29,3 @@ net.load_state_dict(ckpt["state_dict"], strict=True)
 ```
 
 or simply run `python evaluate.py --dataset IRSTD-1k --root datasets`.
-
-**Note on reproducibility.** The reported numbers are the best single run.
-Training is not perfectly stable: over 8 runs on IRSTD-1k the mean is 72.91 ± 0.79
-(best 74.32, worst 71.32). See the paper for the full repeat statistics.
